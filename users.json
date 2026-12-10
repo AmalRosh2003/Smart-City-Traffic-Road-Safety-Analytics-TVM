@@ -1,0 +1,12 @@
+{
+  "admin": {
+    "username": "admin",
+    "full_name": "Administrator",
+    "email": "admin@localhost",
+    "role": "admin",
+    "salt": "d92733f8df9076d76476a8473cc67808",
+    "hash": "bf5e1d429256afa821583d88e73f3869fe366779ccfd2981ca790fd68260e56b",
+    "created": "2026-12-08T19:11:49",
+    "must_change_password": false
+  }
+}
