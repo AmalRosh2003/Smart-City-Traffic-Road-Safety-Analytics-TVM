@@ -96,8 +96,8 @@ AGE_LABELS = ["18-24", "25-34", "35-44", "45-54", "55+"]
 # ---- chatbot configuration ----------------------------------------------------
 # Order matters: the first model is tried first; if it is rate-limited, out of
 # quota or unavailable, the next one is used automatically.
-GEMINI_API_KEY_INLINE = "GEMINI_API_KEY"  # used if no secret/env var is set
-GROQ_API_KEY_INLINE = "GROQ_API_KEY"  # paste a free key from https://console.groq.com/keys (or use GROQ_API_KEY env/secret)
+GEMINI_API_KEY_INLINE = "AQ.Ab8RN6I4WRu90xlYOcyC4SG5_zBLVuOEx98lbR5wGf5cdjJsBw"  # used if no secret/env var is set
+GROQ_API_KEY_INLINE = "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"  # paste a free key from https://console.groq.com/keys (or use GROQ_API_KEY env/secret)
 GROQ_ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
 DEFAULT_GROQ_MODELS = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant", "openai/gpt-oss-20b"]
 DEFAULT_CHATBOT_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
